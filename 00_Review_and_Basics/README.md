@@ -21,11 +21,9 @@ This phase serves as the "Warm-up" (温故) before diving into QML. The goal is 
 
 ## 🧪 Self-Assessment (QA)
 
-Before moving to code, try to answer these questions mentally:
+To verify your understanding, please fill out the answers in the dedicated assessment file:
 
-1.  **Entanglement**: If Alice and Bob share a Bell State $|\Phi^+\rangle = \frac{|00\rangle + |11\rangle}{\sqrt{2}}$, and Alice measures her qubit as `0`, what is the state of Bob's qubit?
-2.  **Phase Kickback**: If I apply a CNOT gate where the control is in state $|+\rangle$ and target is in state $|-\rangle$, what happens to the control qubit? (Hint: This is crucial for Deutsch-Jozsa and Grover).
-3.  **Oracles**: In Grover's algorithm, the oracle marks the solution $|w\rangle$ by applying a phase of -1. Mathematically, $U_f |x\rangle = (-1)^{f(x)} |x\rangle$. Why do we need the "Diffuser" operator afterwards?
+👉 **[Go to QA Assessment](./QA_Assessment.md)**
 
 ---
 
