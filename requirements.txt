@@ -1,0 +1,8 @@
+qiskit
+qiskit-machine-learning
+qiskit-algorithms
+qiskit-aer
+matplotlib
+scikit-learn
+pylatexenc
+jupyterlab
